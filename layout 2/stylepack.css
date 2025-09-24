@@ -1,0 +1,395 @@
+body {
+  background: #111;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+
+.navbar {
+  background: transparent !important;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .nav-link {
+  color: white;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: orange !important;
+}
+
+ .hero-section {
+      background: url('hero\ packages\ image.png') center center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+     .btn-custom {
+      background-color: white;
+      color: black;
+      border-radius: 0;
+      margin: 0 10px;
+      font-weight: 600;
+      padding: 10px 20px;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #ff6600;
+      color: white;
+    }
+
+    .package-section {
+      padding: 60px 0;
+    }
+    
+     .package-card {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 220px; 
+    }
+
+    .package-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(70%); 
+    }
+
+    .package-text {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      color: white;
+      z-index: 2;
+    }
+
+    .package-text h5 {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .package-text p {
+      font-size: 0.9rem;
+      margin: 0;
+    }
+
+    .flip-card {
+      perspective: 1000px;
+      height: 220px;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.7s;
+      transform-style: preserve-3d;
+      border-radius: 12px;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .flip-card-front img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(65%);
+    }
+
+    .front-overlay {
+      position: absolute;
+      left: 15px;
+      bottom: 15px;
+      color: #fff;
+    }
+
+    .front-overlay h5 {
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .flip-card-back {
+      background: #222;
+      transform: rotateY(180deg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .btn-book {
+      background: #ff6600;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-image: none;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: auto;
+      padding: 0 20px;
+    }
+
+    .carousel-control-prev span,
+    .carousel-control-next span {
+      font-size: 2rem;
+      color: #ff6600;
+      font-weight: bold;
+    }
+
+    .divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 25px auto;
+  max-width: 500px;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #555;
+}
+
+.divider .dot {
+  width: 8px;
+  height: 8px;
+  background: #ff6600;
+  border-radius: 50%;
+  margin: 0 12px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px; 
+}
+
+.section-heading h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  font-size: 16px;
+  color: #ccc;
+}
+
+
+.membership-plans {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.flip-card {
+  background: transparent;
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, 
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.flip-card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flip-card-front .overlay {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: white;
+  padding: 10px;
+}
+
+.flip-card-front .overlay h3 {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.flip-card-front .overlay h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.flip-card-front .overlay .price {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.flip-card-front .overlay .line {
+  margin: 5px auto 0;
+  width: 60%;
+  height: 2px;
+  background: white;
+}
+
+.flip-card-back {
+  background: #111;
+  color: white;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  text-align: center;
+}
+
+.flip-card-back p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.btn-book {
+  background: white;
+  color: black;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-book:hover {
+  background: #ff6600;
+  color: white;
+}
+
+.gallery-section {
+  max-width: 1100px;   
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: 1fr; 
+  }
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #111;
+  color: #fff;
+  padding: 40px 60px;
+}
+
+.footer-left {
+  width: 32%;
+  padding-left: 20px;
+}
+
+.footer-center {
+  width: 25%;  
+}
+
+.footer-right {
+  width: 22%;
+  text-align: right;
+  padding-right: 10px;
+}
+
+.footer-right img.social-icons {
+  margin-top: 15px;
+  width: 180px;
+  height: auto;
+}
+
+
+

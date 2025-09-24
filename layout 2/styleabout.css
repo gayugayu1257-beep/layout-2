@@ -1,0 +1,278 @@
+body {
+  background-color: #000;  
+  color: #fff;             
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero-section-about {
+  height: 70vh;
+  background: url("hero\ about\ image.png") no-repeat center center/cover;
+  position: relative;
+}
+
+.hero-section-about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.hero-section-about .container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.btn-warning {
+  background: #f25c05 !important; 
+  border: none;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 6px;
+}
+
+.btn-warning:hover {
+  background: #d94a04 !important;
+}
+
+.about-section {
+  background: #000;   
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about-section .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-section p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.about-section .intro {
+  font-weight: 600;
+}
+
+.about-section .mission {
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 40px;
+  color: #ccc;
+  position: relative;
+}
+
+.about-section .mission::before {
+  content: "“";
+  font-size: 36px;
+  position: absolute;
+  left: -15px;
+  top: -10px;
+  color: #f37021; 
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 15px;
+}
+
+.separator span {
+  flex: 1;
+  max-width: 120px;
+  height: 1px;
+  background: #888;
+}
+
+.separator .dot {
+  width: 10px;
+  height: 10px;
+  background: #888;
+  border-radius: 50%;
+}
+
+  h2 {
+      margin: 40px 0 60px;
+      font-size: 28px;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+
+    .team {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .member-row {
+      display: flex;
+      justify-content: center;
+      gap: 80px;
+    }
+
+    .member {
+      position: relative;
+      width: 220px;
+      height: 280px;
+    }
+
+    .arc {
+      position: absolute;
+      top: -20px;
+      left: 0;
+      width: 120px;
+      height: 320px;
+      background: linear-gradient(180deg, rgb(253, 99, 9), black);
+      border-radius: 100px;
+      z-index: 1;
+    }
+
+    .arc span {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-90deg);
+      transform-origin: center;
+      font-size: 14px;
+      font-weight: bold;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .photo {
+      position: absolute;
+      top: 20px;
+      left: 70px;
+      width: 160px;
+      height: 240px;
+      border-radius: 15px;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 50px auto;
+      max-width: 600px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #555;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      background: #fff;
+      border-radius: 50%;
+      margin: 0 15px;
+    }
+
+    .section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+      padding: 60px 80px;
+    }
+
+    .section img {
+      width: 450px;
+      height: auto;
+      border-radius: 15px;
+      flex-shrink: 0;
+    }
+
+    .content {
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .content h2 {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .content h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 10px;
+      color: #ddd;
+    }
+
+    @media (max-width: 900px) {
+      .section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .content {
+        max-width: 90%;
+      }
+
+      .section img {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+
+    .footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #111;
+  color: #fff;
+  padding: 40px 60px;
+}
+
+.footer-left {
+  width: 32%;
+  padding-left: 20px;
+}
+
+.footer-center {
+  width: 25%;  
+}
+
+.footer-right {
+  width: 22%;
+  text-align: right;
+  padding-right: 10px;
+}
+
+.footer-right img.social-icons {
+  margin-top: 15px;
+  width: 180px;
+  height: auto;
+}

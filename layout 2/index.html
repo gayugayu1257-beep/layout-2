@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness site</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">FIT–OASIS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="package.html">Packages</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nutrition.html">Nutrition</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<header class="hero-section d-flex align-items-center">
+  <div class="container text-center text-white">
+    <h1 class="fw-bold hero-title">THE GYM YOU CALL HOME</h1>
+    <div class="button-group">
+      <label for="analytics-toggle" class="btn btn-light sharp-btn">
+        <img src="images/Fitness Website/analytics icon-home.png" alt="icon" class="me-2"
+          style="width:18px; height:18px;">
+        View Your Analytics
+      </label>
+      <label for="signup-toggle" class="btn btn-light sharp-btn">
+        <img src="images/Fitness Website/home-sign up icon.png" alt="icon" class="me-2"
+          style="width:18px; height:18px;">
+        Membership Sign Up
+      </label>
+    </div>
+      
+    <input type="checkbox" id="analytics-toggle" hidden>
+    <div class="analytics-modal">
+      <div class="analytics-content">
+        <label for="analytics-toggle" class="close-btn">&times;</label>
+        <h2>Hello!</h2>
+        <p><strong>Yedidyah Cherub</strong></p>
+        <p>Analytics data here...</p>
+      </div>
+    </div>
+
+    <input type="checkbox" id="signup-toggle" hidden>
+    <div class="signup-modal">
+      <div class="signup-content">
+        <label for="signup-toggle" class="close-btn">&times;</label>
+        <h2>Membership Sign Up</h2>
+        <input type="text" placeholder="Enter membership ID">
+        <input type="password" placeholder="Enter Password">
+        <button class="btn btn-warning mt-2 w-100">Sign Up</button>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+
+ <section class="about-section py-5 text-center text-white">
+    <div class="container">
+      <p class="intro-text mb-4">
+        FIT-OASIS is a comprehensive fitness institute, which would bring you the best gym in the Tamilnadu.<br>
+        Our team is here to help and support everybody, no matter who they are, to achieve their goals.
+        And it is no secret that FIT-OASIS continues to be the trendsetter in the TAMILNADU fitness community.
+      </p>
+
+      <blockquote class="mission-quote mt-5">
+        <p>
+          Our mission is to create a comfortable environment for everyone, with all types of fitness goals.
+          It’s not just any gym. FIT-OASIS is the gym you call home.
+        </p>
+      </blockquote>
+
+      <a href="about.html" class="btn btn-orange sharp-btn mt-4">
+        MORE ABOUT US <span class="ms-2">→</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="divider">
+    <span></span>
+    <div class="dot"></div>
+    <span></span>
+  </div>
+
+  <section class="features">
+    <h2>Why Choose FIT–OASIS?</h2>
+    <div class="feature-grid">
+      <div class="feature-box">
+        <img src="images/Fitness Website/home-brochure icon.png" alt="icon">
+        <h3>FREE BROCHURE</h3>
+        <p>We provide free brochure for nutrition plan and beginners exercise list</p>
+      </div>
+      <div class="feature-box">
+        <img src="images/Fitness Website/home-guide icon.png" alt="icon">
+        <h3>EXTRA GUIDE</h3>
+        <p>We provide free brochure for nutrition plan and beginners exercise list</p>
+      </div>
+      <div class="feature-box">
+        <img src="images/Fitness Website/home-tread mill icon.png" alt="icon">
+        <h3>TREADMILL</h3>
+        <p>We provide free brochure for nutrition plan and beginners exercise list</p>
+      </div>
+      <div class="feature-box">
+        <img src="images/Fitness Website/home-skipping icon.png" alt="icon">
+        <h3>SKIPPING JUMP</h3>
+        <p>We provide free brochure for nutrition plan and beginners exercise list</p>
+      </div>
+      <div class="feature-box">
+        <img src="images/Fitness Website/home-swing icon.png" alt="icon">
+        <h3>SPORT SWING</h3>
+        <p>We provide free brochure for nutrition plan and beginners exercise list</p>
+      </div>
+      <div class="feature-box">
+        <img src="images/Fitness Website/home -protein icon.png" alt="icon">
+        <h3>EXTRA PROTEIN</h3>
+        <p>We provide free brochure for nutrition plan and beginners exercise list</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <span></span>
+    <div class="dot"></div>
+    <span></span>
+  </div>
+  </section>
+
+  <section class="gallery-section">
+    <h2>FIT–OASIS Gallery</h2>
+    <p>A glimpse from the GYM!</p>
+
+    <div class="gallery-grid">
+      <img src="images/Fitness Website/galkery 1.png" alt="gallery">
+      <img src="images/Fitness Website/gallery 2.png" alt="gallery">
+      <img src="images/Fitness Website/gallery 3.png" alt="gallery">
+      <img src="images/Fitness Website/gallery 4.png" alt="gallery">
+      <img src="images/Fitness Website/gallery 5.png" alt="gallery" class="tall">
+      <img src="images/Fitness Website/gallery 6.png" alt="gallery">
+      <img src="images/Fitness Website/gallery 7.png" alt="gallery">
+      <img src="images/Fitness Website/gallery 8.png" alt="gallery" class="tall">
+      <img src="images/Fitness Website/gallery 9.png" alt="gallery" class="wide">
+    </div>
+
+    <div class="divider">
+      <span></span>
+      <div class="dot"></div>
+      <span></span>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>FIT–OASIS FAQ</h2>
+    <p class="subtitle">Your Questions Answered</p>
+
+    <details>
+      <summary>
+        <span class="symbol"></span>
+        How do I register?
+      </summary>
+      <p>
+        To register, please visit us in person, complete the registration form,
+        and embark on your fitness journey immediately.
+      </p>
+    </details>
+    <details>
+      <summary><span class="symbol"></span>
+        Do You Offer Refunds?
+      </summary>
+      <p>
+        We regret to inform you that we do not offer refunds. Please note that this policy
+        is clearly outlined in your registration form as well.
+      </p>
+    </details>
+    <details>
+      <summary><span class="symbol"></span>
+        Do You Offer Free Trails?
+      </summary>
+      <p>
+        Absolutely, We provide a complimentary one-day trial for individuals who are new to
+        Fit-Oasis. Each person will receive designated timing.
+      </p>
+    </details>
+    <details>
+      <summary><span class="symbol"></span>
+        What is the registration fees?
+      </summary>
+      <p>
+        We do not have a registration fee at Fit-Oasis. Our prices include all charges, and no
+        additional fees are required. Additionally, free water refills are included.
+      </p>
+    </details>
+    <details>
+      <summary><span class="symbol"></span>
+        Can memberships be put on hold?
+      </summary>
+      <p>
+        Membership can only be placed on hold for medical reasons up to 1 week under valid
+        documentation. Special memberships can be hold upto 2 weeks.
+      </p>
+    </details>
+    <details>
+      <summary><span class="symbol"></span>
+        Do You have a ladies' hour?
+      </summary>
+      <p>
+        At Fit-Oasis, we dont have a designated ladies' hour as we are a unisex gym, catering to
+        all members equally.
+      </p>
+    </details>
+  </section>
+
+  <div class="divider">
+      <span></span>
+      <div class="dot"></div>
+      <span></span>
+    </div>
+  </section>
+
+<section class="testimonials">
+  <div class="overlay"></div>
+  <div class="testimonial-container">
+    
+    <div class="testimonial-box">
+      <img src="images/Fitness Website/review dani image.png" alt="User 1">
+      <p>“I Personally loved how the trainer approached and motivating Me”</p>
+      <p class="author">- Ruby Peter</p>
+    </div>
+
+    <div class="testimonial-box">
+      <img src="images/Fitness Website/review ruby image.png" alt="User 2">
+      <p>“I would recommend Fit-Oasis to anyone who is looking for a professional and exceptional services from gym in male'.
+        I personally am very happy with the services I recieved at Fit-Oasis gym”</p>
+      <p class="author">- Yedidah Cherub</p>
+    </div>
+
+    <div class="testimonial-box">
+      <img src="images/Fitness Website/review-yedid image.png" alt="User 3">
+      <p>“Varah salhi thanein the trainers who are very professional & friendly”</p>
+      <p class="author">- Danial Stevenson</p>
+    </div>
+
+    
+    <div class="dots">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-left">
+    <h3>FIT-OASIS</h3>
+    <p>Fit-Oasis is a comprehensive fitness institute, which brings you the best gym experience in the Tamilnadu</p>
+    <p>The Gym you call Home</p>
+    <p><b>Terms & conditions</b></p>
+    <p><b>Privacy policy</b></p>
+    <p>© Fit-Oasis. All Right Reserved</p>
+  </div>
+
+  <div class="footer-center">
+    <h4>Location:</h4>
+    <p>South Street, Fairlands<br>
+       Salem, Tamilnadu<br>
+       India - 636 302</p>
+    <h4>Contact us:</h4>
+    <p>Phone: +91 123457890<br>
+       Email: info@fitoasis.com</p>
+  </div>
+
+  <div class="footer-right">
+    <h4>OUR TIMINGS</h4>
+    <p>Sunday to Saturday<br>
+       5:30am to 10pm<br>
+       Maintenance<br>
+       Every afternoon<br>
+       1.00pm to 2.00pm</p>
+
+    <img src="images/Fitness Website/links icon group - footer.png" alt="Social Icons" class="social-icons">
+  </div>
+</footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
